@@ -1,0 +1,66 @@
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.profile-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.profile-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 700px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-input,
+.profile-textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.profile-text {
+  margin: 6px 0 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.profile-textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.stats-section {
+  margin: 15px 0;
+  font-weight: 500;
+}
+
+.facilities-section {
+  margin-top: 15px;
+}
+
+.facilities-section ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.save-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.save-btn:hover {
+  background: #0056b3;
+}
